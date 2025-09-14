@@ -15,7 +15,7 @@ This project implements a language model for next word prediction using PyTorch.
 1. **Clone the Repository**: 
    ```bash
    git clone <repository-url>
-   cd llm-next-word-prediction
+   cd LLM_From_Scratch
    ```
 
 2. **Install Dependencies**: 
